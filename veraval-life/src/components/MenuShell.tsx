@@ -5,6 +5,7 @@ import type { WorldSettings } from '../game/settings.ts'
 import { AboutPanel } from './AboutPanel.tsx'
 import { CharacterScreen } from './CharacterScreen.tsx'
 import { CityTitle } from './CityTitle.tsx'
+import { CreatorCredit } from './CreatorCredit.tsx'
 import { SettingsPanel } from './SettingsPanel.tsx'
 
 type MenuScreen = 'menu' | 'new' | 'character' | 'settings' | 'about'
@@ -69,6 +70,7 @@ export function MenuShell({ screen, profile, settings, onContinue, onNew, onChar
               <button type="button" onClick={onAbout}>About</button>
             </nav>
             <p className="menu-player">{profile ? `Continue as ${profile.playerName}` : 'Create a character to walk Veraval.'}</p>
+            <CreatorCredit />
           </div>
         ) : null}
         {screen === 'new' || screen === 'character' ? (

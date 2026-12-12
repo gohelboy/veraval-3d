@@ -4,6 +4,7 @@ import type { GameHud } from '../game/Game.ts'
 import type { MapFilters, TimePreset } from '../game/settings.ts'
 import { formatClock, PRESET_MINUTES } from '../game/settings.ts'
 import type { MapArea, MapPlace, RoadPolyline } from '../game/WorldGenerator.ts'
+import { CreatorCredit } from './CreatorCredit.tsx'
 import { EnvironmentPanel } from './EnvironmentPanel.tsx'
 import { Minimap } from './Minimap.tsx'
 import { WorldMap } from './WorldMap.tsx'
@@ -38,6 +39,7 @@ export function GameHUD({ hud, roads, areas, places, filters, touch, portrait, s
   const place = hud.areaName ?? hud.roadName ?? 'Veraval'
   return (
     <div className={`hud${touch ? ' hud-touch' : ''}${showHud ? '' : ' hud-quiet'}`}>
+      <CreatorCredit highlighted />
       <header className="hud-top">
         <div>
           <p className="eyebrow">Current location</p>
