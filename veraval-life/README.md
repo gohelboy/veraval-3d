@@ -12,11 +12,13 @@ npm run dev
 
 Open the URL Vite prints (usually http://localhost:5173).
 
+A production build can be installed: the browser shows Install on the menu when it offers an app, and iPhone uses Share, then Add to Home Screen. Full screen is on the menu and the pause menu. The service worker is registered only in a production build, not while `npm run dev` is running.
+
 The menu continues a saved character or starts a new one. Hold the right mouse button to look around. WASD moves relative to the camera, Shift runs, and Space jumps. Escape pauses. On a phone the left stick moves, a drag on the right side looks, and the buttons jump and run. A touchscreen laptop keeps the keyboard until Settings chooses Touch.
 
 ## Data
 
-`public/data/veraval-world.json` is a local extract. The game does not call Overpass at runtime.
+`public/data/veraval-world.json` is the local extract the game loads. The game does not call Overpass at runtime. The Overture building download used to build that extract lives in `data/` and is not shipped with the site.
 
 Refresh it with:
 
@@ -25,6 +27,10 @@ npm run extract
 ```
 
 That runs `scripts/extract-veraval-data.ts` against the Overpass API for the box centred on 20.9077, 70.3679.
+
+## Search
+
+The title, description, share card, and structured data are in `index.html`. The text inside `#root` is what a browser shows before the game starts, and what a crawler sees if it does not run JavaScript. Canonical URLs, the share image, `robots.txt`, and `sitemap.xml` use https://veravalcity.vercel.app. Preview deployments are `noindex`.
 
 © OpenStreetMap contributors, https://www.openstreetmap.org/copyright
 

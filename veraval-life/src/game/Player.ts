@@ -1,1 +1,1 @@
-export { CharacterAvatar as Player } from './characterModel.ts'
+export { CharacterAvatar as Player } from "./characterModel.ts";

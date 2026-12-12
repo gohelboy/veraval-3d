@@ -30,3 +30,36 @@ The frame loop wrote the new minute onto the HUD object and never published it. 
 
 ### Prevention
 Any HUD field that can change while the player stands still, including the clock, has to publish on that change.
+
+## Lesson
+
+### What went wrong
+The phone map panel grew to about 810px on a 390px screen, so the map and its filter chips ran off the right edge.
+
+### Why it happened
+The panel is a grid item. Its default minimum size is the content width. A single row of filter chips refused to shrink, and the panel grew to fit them.
+
+### Prevention
+On a small screen, give the map panel `min-width: 0`, `max-width: 100%`, and `overflow: hidden`, and let the chip row scroll inside that width.
+
+## Lesson
+
+### What went wrong
+Coastal ambience used filtered brown/white noise beds. Players heard it as annoying hiss, not atmosphere.
+
+### Why it happened
+Noise beds read as static on speakers and headphones, even when heavily filtered and quiet.
+
+### Prevention
+For cozy city ambience, prefer warm sine/triangle pads with slow pitch sway. Keep noise out of the ambient bed; use soft tonal thumps for footsteps.
+
+## Lesson
+
+### What went wrong
+Constant background pads (and earlier noise beds) irritated the player even after switching to “cozy” tones.
+
+### Why it happened
+Any always-on ambient bed stays in the ear while walking Veraval. Soft still means continuous.
+
+### Prevention
+Default to no background music or ambient loop. Keep only short action sounds (footsteps, jump, UI). Add ambience later only behind an explicit opt-in.

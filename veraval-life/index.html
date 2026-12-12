@@ -1,14 +1,181 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-IN">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover, user-scalable=no" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover, user-scalable=no, interactive-widget=resizes-content"
+    />
+    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#07060c" />
+    <meta name="format-detection" content="telephone=no" />
+    <title>Veraval City — Walk Veraval, Gujarat in 3D</title>
+    <meta
+      name="description"
+      content="Walk a mapped square kilometre of Veraval, Gujarat. Real streets and building footprints, a third-person character, and day-to-night light. Free in the browser."
+    />
+    <link rel="canonical" href="%VERAVAL_SITE_URL%/" />
+    <meta name="robots" content="%VERAVAL_ROBOTS%" />
+    <meta name="author" content="gohelboy" />
+    <meta name="application-name" content="Veraval City" />
     <meta name="mobile-web-app-capable" content="yes" />
-    <title>Veraval City</title>
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta
+      name="apple-mobile-web-app-status-bar-style"
+      content="black-translucent"
+    />
+    <meta name="apple-mobile-web-app-title" content="Veraval City" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Veraval City" />
+    <meta property="og:locale" content="en_IN" />
+    <meta
+      property="og:title"
+      content="Veraval City — Walk Veraval, Gujarat in 3D"
+    />
+    <meta
+      property="og:description"
+      content="Walk a mapped square kilometre of Veraval, Gujarat. Real streets and building footprints, a third-person character, and day-to-night light. Free in the browser."
+    />
+    <meta property="og:url" content="%VERAVAL_SITE_URL%/" />
+    <meta property="og:image" content="%VERAVAL_SITE_URL%/og.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Veraval City, a free browser walk through a mapped kilometre of Veraval, Gujarat."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Veraval City — Walk Veraval, Gujarat in 3D"
+    />
+    <meta
+      name="twitter:description"
+      content="Walk a mapped square kilometre of Veraval, Gujarat. Real streets and building footprints, a third-person character, and day-to-night light. Free in the browser."
+    />
+    <meta name="twitter:image" content="%VERAVAL_SITE_URL%/og.png" />
+    <meta
+      name="twitter:image:alt"
+      content="Veraval City, a free browser walk through a mapped kilometre of Veraval, Gujarat."
+    />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/icons/icon-192.png" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": ["VideoGame", "WebApplication"],
+        "name": "Veraval City",
+        "url": "%VERAVAL_SITE_URL%/",
+        "image": "%VERAVAL_SITE_URL%/og.png",
+        "description": "Walk a mapped square kilometre of Veraval, Gujarat. Real streets and building footprints, a third-person character, and day-to-night light. Free in the browser.",
+        "inLanguage": "en-IN",
+        "genre": ["Exploration", "Simulation"],
+        "playMode": "https://schema.org/SinglePlayer",
+        "applicationCategory": "Game",
+        "operatingSystem": "Web",
+        "browserRequirements": "Requires JavaScript and WebGL",
+        "isAccessibleForFree": true,
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "INR"
+        },
+        "author": {
+          "@type": "Person",
+          "name": "gohelboy",
+          "url": "https://www.instagram.com/gohelboy/"
+        },
+        "contentLocation": {
+          "@type": "Place",
+          "name": "Veraval",
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": 20.9077,
+            "longitude": 70.3679
+          },
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Veraval",
+            "addressRegion": "Gujarat",
+            "addressCountry": "IN"
+          }
+        }
+      }
+    </script>
+    <style>
+      html,
+      body,
+      #root {
+        margin: 0;
+        height: 100%;
+        background: #07060c;
+        color: #fff4ec;
+      }
+      body {
+        font-family: "Segoe UI", sans-serif;
+      }
+      .boot-copy {
+        box-sizing: border-box;
+        min-height: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        padding: 32px 24px 48px;
+      }
+      .boot-copy .eyebrow {
+        margin: 0 0 8px;
+        letter-spacing: 0.18em;
+        text-transform: uppercase;
+        font-size: 11px;
+        color: #2ef2ff;
+      }
+      .boot-copy h1 {
+        margin: 0;
+        font-family: Impact, "Arial Black", sans-serif;
+        font-style: italic;
+        font-weight: 400;
+        line-height: 0.78;
+        letter-spacing: 0.01em;
+        text-transform: uppercase;
+        color: #ff2bd6;
+        font-size: clamp(56px, 12vw, 112px);
+      }
+      .boot-copy p {
+        max-width: 38rem;
+      }
+      .boot-copy a {
+        color: #2ef2ff;
+      }
+    </style>
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root">
+      <main class="boot-copy">
+        <p class="eyebrow">Veraval, Gujarat</p>
+        <h1 class="city-title city-title-poster">
+          <span class="city-word" data-text="Veraval">Veraval</span>
+          <span class="city-word city-word-city" data-text="City">City</span>
+        </h1>
+        <p class="menu-tag">One mapped kilometre of the coast.</p>
+        <p class="boot-lead">
+          Walk a mapped square kilometre of Veraval, Gujarat. Real streets and
+          building footprints, a third-person character, and day-to-night light.
+          Free in the browser.
+        </p>
+        <p class="creator-credit">
+          Created by
+          <a
+            href="https://www.instagram.com/gohelboy/"
+            rel="noopener noreferrer"
+            >@gohelboy</a
+          >
+        </p>
+      </main>
+    </div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
