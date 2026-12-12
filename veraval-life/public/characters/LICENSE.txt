@@ -1,0 +1,7 @@
+Man and Woman Casual by Quaternius.
+Public domain (CC0 1.0).
+Cached locally from Poly Pizza so the game does not download them at runtime.
+
+Man: https://poly.pizza/m/HMnuH5geEG
+Woman Casual: https://poly.pizza/m/jpKRgGDxhk
+Source files: public/characters/boy.glb and public/characters/girl.glb
